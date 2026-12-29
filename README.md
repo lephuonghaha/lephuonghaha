@@ -1,4 +1,4 @@
-# Hi, I'm Lê Phương Hà 👋
+# Hi, I'm Lê Phương Hà 
 
 **Software Engineering Student @ FPT University (ISP490 — Cohort K18)**  
 **QA / Software Tester & Full-Stack Developer** | Hanoi, Vietnam
